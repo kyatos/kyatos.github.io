@@ -14,14 +14,10 @@
 }
 
 @font-face {
-    font-family: Day Roman;
-    src: url(fonts/DAYROM__.woff)
-}
-
-@font-face {
     font-family: Linux Biolinum;
     src: url(fonts/LinBiolinum_R.woff)
 }
+
 
 body {
     cursor: url('images/RWHand.cur'), auto;
@@ -69,7 +65,7 @@ nav img {
 
 nav a:hover {
     border-radius: 30px;
-    border: 3px double #ccc;
+    border: 2px double #ccc;
     font-weight: 600;
     text-shadow: 
     -1px -1px 0 #252525,  
@@ -145,7 +141,11 @@ footer {
     font-size: 1.3em;
     border-radius: 25px;
     color: rgb(228, 227, 227);
-    background-color: #6c1515f5;
+    background-color: transparent;
+}
+
+.btn:hover {
+    color: #6c1515f5;
 }
 
 .logo {
@@ -470,7 +470,7 @@ tr {
 
 @media only screen and (max-width: 767px) {
     body {
-        font-size: 1.35em;
+        font-size: 1.3em;
     }
     
     h1 {
