@@ -131,9 +131,14 @@ footer {
     letter-spacing: 0.5ch;
 }
 
-.subb {
+.sub {
     font-size: 1em;
     font-weight: 600;
+}
+
+.title {
+    text-shadow: 
+    0 0 12px #430d0d;
 }
 
 .btn {
