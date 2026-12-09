@@ -42,16 +42,24 @@ h1, h2, h3, h4 {
 
 a {
     color:rgb(255, 255, 255);
-    text-decoration: 2px solid underline;
+    text-decoration: 2px solid underline;  
+    text-shadow:
+    0 0 10px rgb(105, 93, 23);
 }
 
 a:hover {
     color: #6c1515f5;
+    text-shadow:
+    0 0 0;
 }
 
 img {
     max-height: 100%;
     max-width: 100%;
+}
+
+.icon {
+    height: 18px;
 }
 
 nav {
@@ -67,11 +75,7 @@ nav a:hover {
     border-radius: 30px;
     border: 2px double #ccc;
     font-weight: 600;
-    text-shadow: 
-    -1px -1px 0 #252525,  
-     1px -1px 0 #252525,
-    -1px  1px 0 #252525,
-     1px  1px 0 #252525;
+
 }
 
 .navlink {
