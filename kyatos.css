@@ -19,6 +19,18 @@
 }
 
 
+@font-face {
+    font-family: Day Roman;
+    src: url(fonts/DAYROM__.woff)
+}
+
+
+@font-face {
+    font-family: Jura;
+    src: url(fonts/JuraDemiBold.woff2)
+}
+
+
 body {
     cursor: url('images/RWHand.cur'), auto;
     background-color: #181411f5;
